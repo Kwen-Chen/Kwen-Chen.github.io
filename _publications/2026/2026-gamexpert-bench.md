@@ -4,7 +4,7 @@ date:           2026-08-22 00:01:00 +0800
 selected:       true
 pub:            ""
 pub_pre:        ""
-pub_last:       ' <span class="badge badge-pill badge-publication badge-warning">Under Review</span>'
+pub_last:       ' <span class="badge badge-pill badge-publication badge-warning"><span class="lang-en">Technical Report</span><span class="lang-zh">技术报告</span></span>'
 pub_date:       "2026"
 abstract: >-
   We propose GameXpert-Bench, a lifecycle benchmark for coding agents in game development with three tracks: GameGen (building complete games from a single request), GameFix (diagnosing and repairing injected bugs), and GameOpt (multi-turn optimization from real human-agent sessions). Agents prove reliable at building playable foundations but struggle with defect discovery, runtime verification, and preserving existing functionality across changes.
